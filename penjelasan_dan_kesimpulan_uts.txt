@@ -1,0 +1,27 @@
+PENJELASAN DAN KESIMPULAN UTS ALGORITMA DAN PEMROGRAMAN (PYTHON)
+
+PENJELASAN PER SOAL
+
+1. Soal 1 - Kartu Peserta Praktikum
+Program menerima input nama, NIM (bertipe string), dan kelas. Input nama diubah ke format kapital di setiap awal kata menggunakan .title(), sedangkan kelas diubah menjadi huruf kapital semua menggunakan .upper(). Kode peserta dibentuk dengan menggabungkan kelas, tanda hubung (-), dan tiga karakter terakhir dari NIM menggunakan slicing nim[-3:]. Keempat data kemudian ditampilkan dengan posisi titik dua yang sejajar.
+
+2. Soal 2 - Nota Pembelian Paket Praktikum
+Program menerima nama paket, harga, dan jumlah pembelian, lalu menyimpan nama dan harga ke dalam tuple produk. Subtotal dihitung dari perkalian harga (produk[1]) dan jumlah. Satu blok if-else digunakan untuk memberikan diskon 10% apabila subtotal minimal Rp150.000, sedangkan di bawah itu diskon bernilai 0. Seluruh rincian (nama paket, jumlah, harga, subtotal, diskon, dan total bayar) ditampilkan menggunakan fungsi format() dengan nama rata kiri serta angka rata kanan dua desimal.
+
+3. Soal 3 - Rekap Nilai Praktikum
+Program memproses list berisi tiga tuple (nama, tugas, kuis) menggunakan satu perulangan for. Pada setiap iterasi, nilai akhir dihitung dengan bobot 60% tugas dan 40% kuis, lalu dijumlahkan ke variabel total yang diawali dengan nilai 0. Setiap baris data dicetak dalam format tabel sejajar dua desimal menggunakan format(), dan setelah perulangan selesai, rata-rata nilai akhir kelas dihitung dari total dibagi jumlah data.
+
+4. Soal 4 - Antrean Konsultasi Mahasiswa
+Program mengelola urutan antrean dalam list tanpa menggunakan perulangan. Nama baru ditambahkan ke posisi paling belakang dengan .append(), nama prioritas disisipkan ke posisi paling depan dengan .insert(0, ...), lalu orang pertama dilayani dan dikeluarkan dari antrean menggunakan .pop(0). Program kemudian menampilkan nama yang dilayani, sisa antrean, jumlah orang tersisa dengan len(), dan dua nama terdepan menggunakan slicing antrean[:2].
+
+5. Soal 5 - Arsip Peserta Praktikum
+Program menyimpan daftar nama peserta ke dalam file peserta_praktikum.txt menggunakan with open dan encoding UTF-8. Tiga nama awal ditulis ulang dari awal dengan mode w dan digabungkan per baris menggunakan "\n".join(...) diikuti newline. Satu nama tambahan dimasukkan di baris baru dengan mode a (append), lalu seluruh isi file dibaca menggunakan mode r dan dicetak ke layar.
+
+KESIMPULAN
+
+Kelima soal UTS ini melatih pemahaman dasar pemrograman Python secara bertahap dan saling melengkapi:
+- Pengolahan data teks (string) dan pemotongan karakter (slicing).
+- Penggunaan struktur data dasar berupa tuple dan list beserta method manipulasinya.
+- Penerapan logika percabangan (if-else) dan perulangan (for) untuk perhitungan data.
+- Pemformatan tampilan output agar rapi, sejajar, dan mudah dibaca.
+- Pengelolaan file teks (tulis, tambah, dan baca) untuk penyimpanan data sederhana.
