@@ -1,0 +1,41 @@
+# Nama : Fikri Nakhlah Rafi
+# NIM  : 22615023
+# Kelas : A/STI
+# Tugas : MID ALPRO
+
+# data uji A
+
+print("Data uji A")
+print("=" * 10)
+
+antrean = ["Andi", "Budi", "Citra"]
+nama_baru = "Dinda"
+nama_prioritas = "Eko"
+
+antrean.append(nama_baru)
+antrean.insert(0, nama_prioritas)
+dilayani = antrean.pop(0)
+
+print("Nama yang dilayani    :", dilayani)
+print("Sisa antrean          :", antrean)
+print("Jumlah orang tersisa  :", len(antrean))
+print("Dua nama terdepan     :", antrean[:2])
+
+# data uji B
+
+print("Data uji B")
+print("=" * 10)
+
+
+antrean_2 = ["Fani", "Gilang", "Hana"]
+nama_baru_2 = "Indra"
+nama_prioritas_2 = "Joko"
+
+antrean_2.append(nama_baru)
+antrean_2.insert(0, nama_prioritas)
+dilayani_2 = antrean_2.pop(0)
+
+print("Nama yang dilayani    :", dilayani_2)
+print("Sisa antrean          :", antrean_2)
+print("Jumlah orang tersisa  :", len(antrean_2))
+print("Dua nama terdepan     :", antrean_2[:2])

@@ -1,0 +1,47 @@
+# Nama : Fikri Nakhlah Rafi
+# NIM  : 22615023
+# Kelas : A/STI
+# Tugas : MID ALPRO
+
+# data uji A
+
+print("Hasil Data uji A")
+print("=" * 10)
+
+nama_awal = ["Ayu", "Budi", "Citra"]
+nama_tambahan = "Dinda"
+
+# Tulis tiga nama awal dengan mode w
+with open("peserta_praktikum.txt", "w", encoding="utf-8") as file:
+    file.write("\n".join(nama_awal) + "\n")
+
+# Tambahkan satu nama dengan mode a
+with open("peserta_praktikum.txt", "a", encoding="utf-8") as file:
+    file.write(nama_tambahan + "\n")
+
+# Baca dan tampilkan hasilnya dengan mode r
+with open("peserta_praktikum.txt", "r", encoding="utf-8") as file:
+    isi = file.read()
+
+print(isi)
+
+# data uji B
+
+print("Hasil Uji data B")
+print("=" * 10)
+nama_awal_2 = ["Eko", "Fani", "Gilang"]
+nama_tambahan_2 = "Hana"
+
+# tiga nama awal dengan mode w
+with open("peserta_praktikum_2.txt", "w", encoding="utf-8") as file_2:
+    file_2.write("\n".join(nama_awal_2) + "\n")
+
+# Tambahkan satu nama dengan mode a atau append
+with open("peserta_praktikum_2.txt", "a", encoding="utf-8") as file_2:
+    file_2.write(nama_tambahan_2 + "\n")
+
+# Baca dan tampilkan hasilnya dengan mode r
+with open("peserta_praktikum_2.txt", "r", encoding="utf-8") as file_2:
+    hasil_2 = file_2.read()
+
+print(hasil_2)

@@ -1,0 +1,30 @@
+# Nama : Fikri Nakhlah Rafi
+# NIM  : 22615023
+# Kelas : A/STI
+# Tugas : MID ALPRO
+
+# data uji 1
+
+nama = input("Nama: ").title()
+nim = input("NIM: ")
+kelas = input("Kelas: ").upper()
+
+kode = kelas + "-" + nim[-3:]
+
+print("Nama  :", nama)
+print("NIM   :", nim)
+print("Kelas :", kelas)
+print("Kode  :", kode)
+
+# data uji 2
+
+nama_2 = input("Nama: ").title()
+nim_2 = input("NIM: ")
+kelas_2 = input("Kelas: ").upper()
+
+kode_2 = kelas_2 + "-" + nim_2[-3:]
+
+print("Nama  :", nama_2)
+print("NIM   :", nim_2)
+print("Kelas :", kelas_2)
+print("Kode  :", kode_2)

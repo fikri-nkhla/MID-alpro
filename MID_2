@@ -1,0 +1,73 @@
+# Nama : Fikri Nakhlah Rafi
+# NIM  : 22615023
+# Kelas : A/STI
+# Tugas : MID ALPRO
+
+# data uji 1
+
+nama = input("Nama paket: ")
+harga = float(input("Harga: "))
+jumlah = int(input("Jumlah: "))
+
+produk = (nama, harga)
+subtotal = produk[1] * jumlah
+
+if subtotal >= 150000:
+    diskon = subtotal * 0.1
+else:
+    diskon = 0
+
+bayar = subtotal - diskon
+
+print("Nama Paket :", format(produk[0], "<15"))
+print("Jumlah     :", format(jumlah, ">12"))
+print("Harga      :", format(produk[1], ">12.2f"))
+print("Subtotal   :", format(subtotal, ">12.2f"))
+print("Diskon     :", format(diskon, ">12.2f"))
+print("Bayar      :", format(bayar, ">12.2f"))
+
+# data uji 2
+
+nama_2 = input("Nama paket: ")
+harga_2 = float(input("Harga: "))
+jumlah_2 = int(input("Jumlah: "))
+
+produk_2 = (nama, harga)
+subtotal_2 = produk_2[1] * jumlah
+
+if subtotal_2 >= 150000:
+    diskon_2 = subtotal_2 * 0.1
+else:
+    diskon_2 = 0
+
+bayar_2 = subtotal_2 - diskon_2
+
+print("Nama Paket :", format(produk_2[0], "<15"))
+print("Jumlah     :", format(jumlah_2, ">12"))
+print("Harga      :", format(produk_2[1], ">12.2f"))
+print("Subtotal   :", format(subtotal_2, ">12.2f"))
+print("Diskon     :", format(diskon_2, ">12.2f"))
+print("Bayar      :", format(bayar_2, ">12.2f"))
+
+# data uji 3
+
+nama_3 = input("Nama paket: ")
+harga_3 = float(input("Harga: "))
+jumlah_3 = int(input("Jumlah: "))
+
+produk_3 = (nama, harga)
+subtotal_3 = produk[1] * jumlah
+
+if subtotal_3 >= 150000:
+    diskon_3 = subtotal_3 * 0.1
+else:
+    diskon_3 = 0
+
+bayar_3 = subtotal_3 - diskon_3
+
+print("Nama Paket :", format(produk_3[0], "<15"))
+print("Jumlah     :", format(jumlah_3, ">12"))
+print("Harga      :", format(produk_3[1], ">12.2f"))
+print("Subtotal   :", format(subtotal_3, ">12.2f"))
+print("Diskon     :", format(diskon_3, ">12.2f"))
+print("Bayar      :", format(bayar_3, ">12.2f"))

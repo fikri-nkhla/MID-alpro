@@ -1,0 +1,44 @@
+# Nama : Fikri Nakhlah Rafi
+# NIM  : 22615023
+# Kelas : A/STI
+# Tugas : MID ALPRO
+
+# data uji A
+
+data = [
+    ("Ayu", 80, 90),
+    ("Budi", 75, 85),
+    ("Citra", 90, 88)
+]
+
+total = 0
+
+print(format("Nama", "<12"), format("Tugas", ">8"), format("Kuis", ">8"), format("Akhir", ">8"))
+
+for nama, tugas, kuis in data:
+    nilai_akhir = 0.6 * tugas + 0.4 * kuis
+    total = total + nilai_akhir
+    print(format(nama, "<12"), format(tugas, ">8.2f"), format(kuis, ">8.2f"), format(nilai_akhir, ">8.2f"))
+
+rata_rata = total / len(data)
+print("Rata-rata Nilai Akhir Kelas:", format(rata_rata, ".2f"))
+
+# data uji B
+
+data_2 = [
+    ("Dinda", 100, 90),
+    ("Eko", 60, 70),
+    ("fani", 85, 75)
+]
+
+total = 0
+
+print(format("Nama", "<12"), format("Tugas", ">8"), format("Kuis", ">8"), format("Akhir", ">8"))
+
+for nama_2, tugas_2, kuis_2 in data_2:
+    nilai_akhir2 = 0.6 * tugas_2 + 0.4 * kuis_2
+    total_2 = total + nilai_akhir2
+    print(format(nama_2, "<12"), format(tugas_2, ">8.2f"), format(kuis_2, ">8.2f"), format(nilai_akhir2, ">8.2f"))
+
+rata_rata2 = total_2 / len(data)
+print("Rata-rata Nilai Akhir Kelas:", format(rata_rata2, ".2f"))
